@@ -1,0 +1,165 @@
+2026-12-15T08:01:11.119Z type=api_call user=omar src=10.8.1.4 method=POST endpoint="/api/v1/footage" status=200 latency_ms=237
+2026-12-15T08:03:19.667Z type=api_call user=kim src=10.8.1.9 method=POST endpoint="/api/v1/users" status=200 latency_ms=356
+2026-12-15T08:03:58.946Z type=api_call user=raj src=10.8.2.15 method=GET endpoint="/api/v1/footage" status=403 latency_ms=250
+2026-12-15T08:05:00.991Z type=api_call user=omar src=10.8.1.9 method=POST endpoint="/api/v1/doors" status=200 latency_ms=225
+2026-12-15T08:06:01.270Z type=heartbeat device=sensor-air-3 firmware=3.4.0 status=ok
+2026-12-15T08:06:27.189Z type=api_call user=raj src=10.8.1.9 method=POST endpoint="/api/v1/footage" status=200 latency_ms=340
+2026-12-15T08:07:29.775Z type=api_call user=kim src=10.8.1.4 method=GET endpoint="/api/v1/cameras" status=200 latency_ms=186
+2026-12-15T08:08:43.744Z type=api_call user=raj src=10.8.2.15 method=GET endpoint="/api/v1/cameras" status=200 latency_ms=201
+2026-12-15T08:11:03.934Z type=api_call user=api_bot src=10.8.2.15 method=GET endpoint="/api/v1/footage" status=200 latency_ms=170
+2026-12-15T08:12:24.163Z type=api_call user=nina src=10.8.1.9 method=POST endpoint="/api/v1/alerts" status=200 latency_ms=189
+2026-12-15T08:14:29.572Z type=heartbeat device=cam-garage firmware=3.4.0 status=ok
+2026-12-15T08:15:03.388Z type=api_call user=omar src=10.8.1.4 method=GET endpoint="/api/v1/alerts" status=200 latency_ms=180
+2026-12-15T08:16:04.989Z type=api_call user=api_bot src=10.8.1.9 method=POST endpoint="/api/v1/alerts" status=200 latency_ms=196
+2026-12-15T08:16:51.078Z type=permission_change user=nina target_user=kim new_role="Site Viewer"
+2026-12-15T08:17:54.812Z type=api_call user=kim src=192.168.50.3 method=GET endpoint="/api/v1/doors" status=200 latency_ms=76
+2026-12-15T08:19:10.595Z type=api_call user=raj src=10.8.1.4 method=GET endpoint="/api/v1/users" status=200 latency_ms=125
+2026-12-15T08:19:32.701Z type=heartbeat device=cam-garage firmware=3.4.2 status=ok
+2026-12-15T08:20:49.699Z type=api_call user=raj src=10.8.2.15 method=GET endpoint="/api/v1/users" status=200 latency_ms=395
+2026-12-15T08:21:22.919Z type=api_call user=nina src=10.8.1.4 method=POST endpoint="/api/v1/footage" status=200 latency_ms=296
+2026-12-15T08:23:30.087Z type=permission_change user=nina target_user=kim new_role="Site Viewer"
+2026-12-15T08:24:29.993Z type=api_call user=nina src=10.8.2.15 method=POST endpoint="/api/v1/cameras" status=200 latency_ms=244
+2026-12-15T08:26:07.421Z type=api_call user=kim src=10.8.1.9 method=POST endpoint="/api/v1/users" status=200 latency_ms=318
+2026-12-15T08:28:11.767Z type=api_call user=api_bot src=10.8.1.9 method=GET endpoint="/api/v1/doors" status=200 latency_ms=182
+2026-12-15T08:30:22.787Z type=api_call user=nina src=10.8.1.9 method=GET endpoint="/api/v1/doors" status=200 latency_ms=290
+2026-12-15T08:31:21.995Z type=heartbeat device=cam-garage firmware=3.4.2 status=ok
+2026-12-15T08:33:38.134Z type=api_call user=kim src=192.168.50.3 method=POST endpoint="/api/v1/users" status=200 latency_ms=183
+2026-12-15T08:34:10.476Z type=api_call user=omar src=10.8.1.4 method=GET endpoint="/api/v1/doors" status=200 latency_ms=290
+2026-12-15T08:34:56.251Z type=api_call user=nina src=10.8.1.4 method=POST endpoint="/api/v1/doors" status=200 latency_ms=50
+2026-12-15T08:36:36.052Z type=api_call user=raj src=192.168.50.3 method=POST endpoint="/api/v1/footage" status=401 latency_ms=390
+2026-12-15T08:37:24.280Z type=api_call user=kim src=192.168.50.3 method=GET endpoint="/api/v1/alerts" status=200 latency_ms=96
+2026-12-15T08:38:27.038Z type=api_call user=api_bot src=192.168.50.3 method=GET endpoint="/api/v1/cameras" status=200 latency_ms=341
+2026-12-15T08:39:48.098Z type=permission_change user=nina target_user=raj new_role="Site Viewer"
+2026-12-15T08:40:42.869Z type=api_call user=kim src=10.8.1.9 method=GET endpoint="/api/v1/alerts" status=200 latency_ms=166
+2026-12-15T08:41:44.965Z type=api_call user=kim src=192.168.50.3 method=GET endpoint="/api/v1/users" status=200 latency_ms=256
+2026-12-15T08:42:28.471Z type=heartbeat device=cam-entry firmware=3.4.2 status=ok
+2026-12-15T08:44:23.719Z type=api_call user=raj src=10.8.1.4 method=GET endpoint="/api/v1/doors" status=200 latency_ms=322
+2026-12-15T08:45:20.367Z type=api_call user=kim src=192.168.50.3 method=GET endpoint="/api/v1/users" status=200 latency_ms=95
+2026-12-15T08:46:47.634Z type=api_call user=kim src=10.8.1.4 method=POST endpoint="/api/v1/footage" status=200 latency_ms=48
+2026-12-15T08:47:18.210Z type=heartbeat device=sensor-air-3 firmware=3.4.0 status=ok
+2026-12-15T08:49:11.099Z type=api_call user=omar src=10.8.1.4 method=POST endpoint="/api/v1/doors" status=200 latency_ms=225
+2026-12-15T08:51:07.415Z type=api_call user=raj src=192.168.50.3 method=GET endpoint="/api/v1/alerts" status=200 latency_ms=215
+2026-12-15T08:53:01.120Z type=permission_change user=nina target_user=raj new_role="Site Viewer"
+2026-12-15T08:53:34.786Z type=heartbeat device=door-ctrl-2 firmware=2.9.1 status=ok
+2026-12-15T08:55:40.470Z type=api_call user=nina src=10.8.2.15 method=GET endpoint="/api/v1/footage" status=200 latency_ms=150
+2026-12-15T08:56:39.950Z type=api_call user=kim src=192.168.50.3 method=GET endpoint="/api/v1/doors" status=401 latency_ms=337
+2026-12-15T08:57:44.323Z type=heartbeat device=cam-garage firmware=3.4.0 status=ok
+2026-12-15T09:00:01.465Z type=api_call user=api_bot src=10.8.2.15 method=GET endpoint="/api/v1/doors" status=200 latency_ms=104
+2026-12-15T09:02:07.362Z type=api_call user=raj src=192.168.50.3 method=POST endpoint="/api/v1/doors" status=200 latency_ms=157
+2026-12-15T09:03:14.631Z type=heartbeat device=sensor-air-3 firmware=3.4.2 status=ok
+2026-12-15T09:05:11.903Z type=heartbeat device=sensor-air-3 firmware=3.4.0 status=degraded
+2026-12-15T09:05:51.399Z type=heartbeat device=cam-garage firmware=3.4.2 status=ok
+2026-12-15T09:06:12.550Z type=heartbeat device=cam-entry firmware=3.4.0 status=degraded
+2026-12-15T09:07:37.822Z type=api_call user=nina src=10.8.1.9 method=GET endpoint="/api/v1/users" status=200 latency_ms=208
+2026-12-15T09:08:03.082Z type=api_call user=kim src=10.8.1.9 method=GET endpoint="/api/v1/alerts" status=401 latency_ms=209
+2026-12-15T09:09:32.214Z type=heartbeat device=cam-garage firmware=3.4.2 status=ok
+2026-12-15T09:11:01.661Z type=heartbeat device=sensor-air-3 firmware=3.4.0 status=ok
+2026-12-15T09:12:51.394Z type=api_call user=nina src=192.168.50.3 method=GET endpoint="/api/v1/cameras" status=200 latency_ms=279
+2026-12-15T09:15:02.442Z type=api_call user=raj src=10.8.1.4 method=POST endpoint="/api/v1/users" status=200 latency_ms=108
+2026-12-15T09:16:02.445Z type=heartbeat device=door-ctrl-2 firmware=2.9.1 status=ok
+2026-12-15T09:16:37.209Z type=api_call user=nina src=10.8.2.15 method=GET endpoint="/api/v1/users" status=200 latency_ms=49
+2026-12-15T09:18:37.454Z type=api_call user=kim src=192.168.50.3 method=POST endpoint="/api/v1/users" status=200 latency_ms=92
+2026-12-15T09:19:30.466Z type=permission_change user=nina target_user=raj new_role="Site Viewer"
+2026-12-15T09:21:18.562Z type=api_call user=omar src=192.168.50.3 method=POST endpoint="/api/v1/alerts" status=403 latency_ms=124
+2026-12-15T09:21:40.898Z type=api_call user=nina src=10.8.2.15 method=GET endpoint="/api/v1/footage" status=200 latency_ms=47
+2026-12-15T09:22:59.477Z type=api_call user=omar src=10.8.1.9 method=GET endpoint="/api/v1/footage" status=200 latency_ms=204
+2026-12-15T09:23:48.097Z type=api_call user=omar src=10.8.1.4 method=GET endpoint="/api/v1/users" status=200 latency_ms=212
+2026-12-15T09:25:38.747Z type=api_call user=omar src=10.8.1.9 method=POST endpoint="/api/v1/cameras" status=200 latency_ms=173
+2026-12-15T09:27:46.485Z type=api_call user=omar src=10.8.1.9 method=POST endpoint="/api/v1/cameras" status=200 latency_ms=201
+2026-12-15T09:28:35.617Z type=heartbeat device=cam-garage firmware=3.4.0 status=ok
+2026-12-15T09:30:24.343Z type=heartbeat device=sensor-air-3 firmware=3.4.0 status=degraded
+2026-12-15T09:32:00.479Z type=api_call user=omar src=10.8.1.9 method=POST endpoint="/api/v1/doors" status=200 latency_ms=266
+2026-12-15T09:33:24.015Z type=api_call user=nina src=10.8.2.15 method=GET endpoint="/api/v1/cameras" status=403 latency_ms=163
+2026-12-15T09:33:42.208Z type=api_call user=api_bot src=192.168.50.3 method=GET endpoint="/api/v1/cameras" status=200 latency_ms=23
+2026-12-15T09:34:20.014Z type=api_call user=nina src=10.8.1.4 method=POST endpoint="/api/v1/cameras" status=200 latency_ms=82
+2026-12-15T09:36:38.586Z type=api_call user=api_bot src=10.8.1.4 method=GET endpoint="/api/v1/users" status=200 latency_ms=41
+2026-12-15T09:37:55.353Z type=api_call user=omar src=10.8.1.9 method=GET endpoint="/api/v1/footage" status=200 latency_ms=257
+2026-12-15T09:38:40.540Z type=heartbeat device=cam-garage firmware=3.4.0 status=degraded
+2026-12-15T09:40:50.510Z type=heartbeat device=door-ctrl-2 firmware=2.9.1 status=ok
+2026-12-15T09:41:43.114Z type=heartbeat device=cam-entry firmware=3.4.0 status=ok
+2026-12-15T09:43:43.618Z type=api_call user=omar src=192.168.50.3 method=POST endpoint="/api/v1/users" status=200 latency_ms=84
+2026-12-15T09:45:02.733Z type=api_call user=kim src=10.8.2.15 method=GET endpoint="/api/v1/footage" status=200 latency_ms=262
+2026-12-15T09:47:05.448Z type=api_call user=omar src=10.8.1.9 method=GET endpoint="/api/v1/cameras" status=200 latency_ms=315
+2026-12-15T09:49:21.349Z type=heartbeat device=door-ctrl-2 firmware=2.9.1 status=ok
+2026-12-15T09:49:51.364Z type=heartbeat device=door-ctrl-1 firmware=3.4.2 status=ok
+2026-12-15T09:50:30.800Z type=api_call user=kim src=192.168.50.3 method=GET endpoint="/api/v1/alerts" status=200 latency_ms=132
+2026-12-15T09:51:51.246Z type=heartbeat device=door-ctrl-2 firmware=2.9.1 status=ok
+2026-12-15T09:52:37.258Z type=api_call user=omar src=10.8.2.15 method=GET endpoint="/api/v1/users" status=403 latency_ms=191
+2026-12-15T09:54:26.561Z type=api_call user=api_bot src=10.8.1.9 method=GET endpoint="/api/v1/alerts" status=403 latency_ms=70
+2026-12-15T09:55:24.111Z type=api_call user=api_bot src=10.8.1.4 method=POST endpoint="/api/v1/doors" status=403 latency_ms=121
+2026-12-15T09:56:09.294Z type=api_call user=omar src=192.168.50.3 method=GET endpoint="/api/v1/doors" status=401 latency_ms=226
+2026-12-15T09:58:11.099Z type=api_call user=nina src=10.8.1.4 method=POST endpoint="/api/v1/doors" status=200 latency_ms=200
+2026-12-15T09:58:42.185Z type=api_call user=nina src=10.8.1.4 method=GET endpoint="/api/v1/doors" status=200 latency_ms=348
+2026-12-15T10:00:34.897Z type=api_call user=raj src=192.168.50.3 method=GET endpoint="/api/v1/cameras" status=200 latency_ms=284
+2026-12-15T10:01:08.401Z type=api_call user=omar src=10.8.1.4 method=GET endpoint="/api/v1/cameras" status=200 latency_ms=325
+2026-12-15T10:01:24.831Z type=api_call user=kim src=192.168.50.3 method=GET endpoint="/api/v1/users" status=200 latency_ms=32
+2026-12-15T10:03:44.960Z type=heartbeat device=door-ctrl-1 firmware=3.4.2 status=ok
+2026-12-15T10:04:34.821Z type=api_call user=raj src=192.168.50.3 method=GET endpoint="/api/v1/alerts" status=200 latency_ms=147
+2026-12-15T10:04:53.773Z type=api_call user=omar src=10.8.1.9 method=GET endpoint="/api/v1/alerts" status=200 latency_ms=57
+2026-12-15T10:06:33.021Z type=heartbeat device=door-ctrl-1 firmware=3.4.2 status=ok
+2026-12-15T10:07:35.164Z type=api_call user=api_bot src=10.8.2.15 method=POST endpoint="/api/v1/users" status=200 latency_ms=319
+2026-12-15T10:09:55.013Z type=api_call user=nina src=10.8.2.15 method=POST endpoint="/api/v1/alerts" status=200 latency_ms=166
+2026-12-15T10:11:39.906Z type=api_call user=omar src=10.8.2.15 method=GET endpoint="/api/v1/alerts" status=200 latency_ms=129
+2026-12-15T10:13:41.642Z type=api_call user=raj src=10.8.1.4 method=GET endpoint="/api/v1/doors" status=200 latency_ms=78
+2026-12-15T10:15:53.360Z type=api_call user=omar src=10.8.1.9 method=GET endpoint="/api/v1/cameras" status=200 latency_ms=78
+2026-12-15T10:17:19.253Z type=api_call user=omar src=192.168.50.3 method=GET endpoint="/api/v1/cameras" status=401 latency_ms=282
+2026-12-15T10:18:00.779Z type=api_call user=raj src=10.8.1.9 method=GET endpoint="/api/v1/alerts" status=200 latency_ms=272
+2026-12-15T10:20:18.207Z type=api_call user=omar src=10.8.1.9 method=GET endpoint="/api/v1/alerts" status=200 latency_ms=158
+2026-12-15T10:21:57.621Z type=api_call user=kim src=10.8.1.4 method=POST endpoint="/api/v1/alerts" status=200 latency_ms=55
+2026-12-15T10:23:35.795Z type=heartbeat device=cam-garage firmware=3.4.2 status=degraded
+2026-12-15T10:25:42.408Z type=api_call user=omar src=192.168.50.3 method=GET endpoint="/api/v1/cameras" status=200 latency_ms=36
+2026-12-15T10:27:53.962Z type=api_call user=nina src=10.8.2.15 method=GET endpoint="/api/v1/doors" status=200 latency_ms=169
+2026-12-15T10:29:02.306Z type=api_call user=kim src=10.8.1.4 method=POST endpoint="/api/v1/alerts" status=200 latency_ms=117
+2026-12-15T10:30:00.516Z type=api_call user=kim src=192.168.50.3 method=GET endpoint="/api/v1/cameras" status=200 latency_ms=120
+2026-12-15T10:31:18.646Z type=api_call user=api_bot src=10.8.1.4 method=POST endpoint="/api/v1/alerts" status=200 latency_ms=397
+2026-12-15T10:32:30.498Z type=api_call user=nina src=10.8.1.9 method=GET endpoint="/api/v1/alerts" status=200 latency_ms=253
+2026-12-15T10:34:08.950Z type=api_call user=omar src=10.8.1.9 method=POST endpoint="/api/v1/users" status=200 latency_ms=43
+2026-12-15T10:34:52.818Z type=heartbeat device=cam-entry firmware=3.4.0 status=ok
+2026-12-15T10:35:46.235Z type=api_call user=api_bot src=10.8.1.9 method=GET endpoint="/api/v1/doors" status=200 latency_ms=314
+2026-12-15T10:37:49.523Z type=api_call user=api_bot src=10.8.1.9 method=POST endpoint="/api/v1/cameras" status=200 latency_ms=254
+2026-12-15T10:40:00.808Z type=api_call user=omar src=192.168.50.3 method=GET endpoint="/api/v1/doors" status=200 latency_ms=297
+2026-12-15T10:41:32.889Z type=heartbeat device=door-ctrl-1 firmware=3.4.0 status=degraded
+2026-12-15T10:42:12.556Z type=heartbeat device=sensor-air-3 firmware=3.4.0 status=ok
+2026-12-15T10:44:02.907Z type=api_call user=kim src=10.8.1.9 method=GET endpoint="/api/v1/users" status=200 latency_ms=104
+2026-12-15T10:44:31.117Z type=heartbeat device=door-ctrl-2 firmware=2.9.1 status=degraded
+2026-12-15T10:46:35.061Z type=api_call user=kim src=10.8.2.15 method=GET endpoint="/api/v1/alerts" status=200 latency_ms=281
+2026-12-15T10:47:02.531Z type=api_call user=kim src=10.8.1.4 method=GET endpoint="/api/v1/users" status=200 latency_ms=166
+2026-12-15T10:48:27.979Z type=api_call user=nina src=10.8.1.9 method=POST endpoint="/api/v1/users" status=200 latency_ms=295
+2026-12-15T10:50:34.628Z type=api_call user=nina src=10.8.1.9 method=GET endpoint="/api/v1/users" status=200 latency_ms=362
+2026-12-15T10:51:50.001Z type=api_call user=raj src=192.168.50.3 method=POST endpoint="/api/v1/doors" status=200 latency_ms=368
+2026-12-15T10:52:29.425Z type=api_call user=nina src=10.8.1.9 method=GET endpoint="/api/v1/footage" status=403 latency_ms=79
+2026-12-15T10:54:45.424Z type=heartbeat device=cam-entry firmware=3.4.0 status=ok
+2026-12-15T10:55:17.865Z type=api_call user=api_bot src=10.8.1.9 method=GET endpoint="/api/v1/doors" status=200 latency_ms=112
+2026-12-15T10:55:57.460Z type=api_call user=raj src=10.8.1.9 method=POST endpoint="/api/v1/alerts" status=200 latency_ms=34
+2026-12-15T10:56:48.476Z type=heartbeat device=cam-garage firmware=3.4.2 status=ok
+2026-12-15T10:59:00.178Z type=heartbeat device=door-ctrl-1 firmware=3.4.2 status=ok
+2026-12-15T11:00:06.975Z type=api_call user=kim src=192.168.50.3 method=GET endpoint="/api/v1/footage" status=200 latency_ms=294
+2026-12-15T11:00:23.843Z type=api_call user=api_bot src=192.168.50.3 method=GET endpoint="/api/v1/alerts" status=200 latency_ms=192
+2026-12-15T11:01:57.273Z type=api_call user=omar src=10.8.2.15 method=POST endpoint="/api/v1/cameras" status=200 latency_ms=76
+2026-12-15T11:02:29.984Z type=api_call user=api_bot src=192.168.50.3 method=GET endpoint="/api/v1/doors" status=200 latency_ms=271
+2026-12-15T11:04:12.676Z type=heartbeat device=sensor-air-3 firmware=3.4.2 status=degraded
+2026-12-15T11:05:11.079Z type=api_call user=omar src=10.8.1.9 method=GET endpoint="/api/v1/alerts" status=401 latency_ms=311
+2026-12-15T11:07:08.607Z type=api_call user=kim src=10.8.1.4 method=GET endpoint="/api/v1/footage" status=403 latency_ms=147
+2026-12-15T11:09:22.164Z type=heartbeat device=door-ctrl-1 firmware=3.4.2 status=ok
+2026-12-15T11:11:32.770Z type=api_call user=raj src=10.8.1.4 method=GET endpoint="/api/v1/cameras" status=200 latency_ms=160
+2026-12-15T11:12:10.916Z type=heartbeat device=cam-garage firmware=3.4.0 status=degraded
+2026-12-15T11:13:02.456Z type=heartbeat device=cam-garage firmware=3.4.0 status=degraded
+2026-12-15T11:14:34.260Z type=heartbeat device=door-ctrl-2 firmware=2.9.1 status=degraded
+2026-12-15T11:16:06.389Z type=api_call user=api_bot src=10.8.2.15 method=POST endpoint="/api/v1/cameras" status=200 latency_ms=365
+2026-12-15T11:16:43.306Z type=api_call user=raj src=10.8.1.9 method=GET endpoint="/api/v1/alerts" status=200 latency_ms=325
+2026-12-15T11:17:37.777Z type=api_call user=raj src=192.168.50.3 method=GET endpoint="/api/v1/cameras" status=200 latency_ms=196
+2026-12-15T11:19:39.929Z type=api_call user=api_bot src=198.18.7.44 method=GET endpoint="/api/v1/users" status=403 latency_ms=15
+2026-12-15T11:19:41.431Z type=api_call user=api_bot src=198.18.7.44 method=GET endpoint="/api/v1/footage" status=403 latency_ms=15
+2026-12-15T11:19:43.869Z type=api_call user=api_bot src=198.18.7.44 method=GET endpoint="/api/v1/doors" status=403 latency_ms=15
+2026-12-15T11:19:45.029Z type=api_call user=api_bot src=198.18.7.44 method=GET endpoint="/api/v1/admin" status=403 latency_ms=15
+2026-12-15T11:19:47.323Z type=api_call user=api_bot src=198.18.7.44 method=GET endpoint="/api/v1/keys" status=403 latency_ms=15
+2026-12-15T11:19:49.495Z type=api_call user=api_bot src=198.18.7.44 method=GET endpoint="/api/v1/export" status=403 latency_ms=15
+2026-12-15T11:19:51.639Z type=api_call user=api_bot src=198.18.7.44 method=GET endpoint="/api/v1/audit" status=403 latency_ms=15
+2026-12-15T11:19:53.768Z type=api_call user=api_bot src=198.18.7.44 method=GET endpoint="/api/v1/settings" status=403 latency_ms=15
+2026-12-15T23:42:10.981Z type=permission_change user=omar target_user=omar new_role="Org Admin"
+2026-12-15T23:43:10.189Z type=api_call user=omar src=10.8.2.15 method=POST endpoint="/api/v1/footage" status=200 latency_ms=380
+
+WARN buffer overflow in forwarder
+2026-12-15T23:59:01.120Z
+2026-12-15T23:59:02.004Z type=api_call user=kim endpoint="/api/v1/cameras status=200
+2026-12-15T23:59:03Z type=heartbeat device=cam-entry firmware=3.4.2 status=ok
