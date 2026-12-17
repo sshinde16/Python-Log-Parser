@@ -1,6 +1,11 @@
 from datetime import datetime
 from collections import Counter
+import csv
 #10.0.0.8 - - [16/Dec/2026:09:00:41 -0800] "GET /index.html HTTP/1.1" 200 9212
+# import os
+# print("Running from:", os.getcwd())
+# print("Reading:", os.path.abspath("access.log"))
+# print("Size:", os.path.getsize("access.log"), "bytes")
 
 def parse_line(line):
     parts = line.split(" ")
@@ -77,3 +82,16 @@ for r in record:
         errors_by_path[f.get("Path")] += 1
 
 print("Paths with errors: ", errors_by_path)
+
+
+## Generate CSV output
+columns = ["Timestamp", "IP", "User", "Method", "Path", "Status", "Data"]
+
+with open("parsed_access.csv", "w", newline="") as out:
+    writer = csv.writer(out)
+    writer.writerow(columns)
+    for r in record:
+        f = r["Fields"]
+        writer.writerow([r["Timestamp"], f["IP"], f["User"], f["Method"],f["Path"], f["Status"], f["Data"]])
+
+print("Wrote", len(record), "rows to parsed_access.csv")
